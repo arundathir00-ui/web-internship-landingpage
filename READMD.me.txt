@@ -1,0 +1,21 @@
+# Web Internship Landing Page
+
+A small responsive landing page built for the Web Development internship task.
+
+## Files
+- index.html — main page
+- style.css — styles
+
+## How to run
+1. Open the project folder in VS Code.
+2. Install the Live Server extension.
+3. Right-click index.html → Open with Live Server.
+
+## GitHub upload
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/USERNAME/REPO.git
+git push -u origin main

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Productive — Landing Page</title>
+  <meta name="description" content="Responsive landing page for Web Development internship task." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Productive<span class="dot">.</span></a>
+
+      <input id="nav-toggle" class="nav-toggle" type="checkbox" aria-label="Toggle navigation" />
+
+      <nav class="nav" role="navigation">
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn" href="#get-started">Get Started</a></li>
+        </ul>
+      </nav>
+
+      <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Build fast. Ship faster.</h1>
+          <p class="lead">A clean, responsive landing page template made for the Web Development internship task.</p>
+          <p class="hero-cta">
+            <a href="#get-started" class="btn btn-primary">Get Started</a>
+            <a href="#features" class="btn btn-outline">See Features</a>
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <svg width="320" height="220" xmlns="http://www.w3.org/2000/svg">
+            <rect rx="12" width="320" height="220" fill="url(#g)" />
+            <defs>
+              <linearGradient id="g" x1="0" x2="1">
+                <stop offset="0" stop-color="#7b61ff" />
+                <stop offset="1" stop-color="#1fd6c6" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <h2>Features</h2>
+        <div class="features-grid">
+          <article class="card">
+            <h3>Responsive</h3>
+            <p>Designed to work across phones, tablets and desktops using Flexbox and Grid.</p>
+          </article>
+          <article class="card">
+            <h3>Modern layout</h3>
+            <p>Uses CSS variables, Flexbox and CSS Grid for a clean layout.</p>
+          </article>
+          <article class="card">
+            <h3>Accessible</h3>
+            <p>Semantic HTML and keyboard-friendly navigation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About this project</h2>
+        <p>This page was created to satisfy the internship task: create a responsive landing page using HTML & CSS.</p>
+      </div>
+    </section>
+
+    <section id="get-started" class="get-started">
+      <div class="container">
+        <h2>Get started</h2>
+        <p>To use this template, copy the files into a folder and open <code>index.html</code> in a browser.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 Productive. Built for Web Development Internship.</p>
+      <div class="social">
+        <a href="#">Twitter</a>
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('click', function (e) {
+      if (e.target.matches('.nav a')) document.getElementById('nav-toggle').checked = false;
+    });
+  </script>
+</body>
+</html>
